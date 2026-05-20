@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Task Tracker</title>
+    </head>
+    <body>
+        <div class="container" id="app">
+            <div role="group">
+                <input
+                    id="taskInput"
+                    name="taskInput"
+                    type="text"
+                    placeholder="Enter your task..."
+                />
+                <button id="addBtn" type="button">Add</button>
+            </div>
+
+            <ul class="list">
+                <li class="list-item">
+                    <span>Create a task tracker api + api</span>
+
+                    <div>
+                        <button class="outline" type="button" id="editBtn">
+                            Edit
+                        </button>
+                        <button
+                            class="outline secondary"
+                            type="button"
+                            id="deleteBtn"
+                        >
+                            Delete
+                        </button>
+                    </div>
+                </li>
+                <li class="list-item">
+                    <span>Create a task tracker api + api</span>
+
+                    <div>
+                        <button class="outline" type="button" id="editBtn">
+                            Edit
+                        </button>
+                        <button
+                            class="outline secondary"
+                            type="button"
+                            id="deleteBtn"
+                        >
+                            Delete
+                        </button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <script type="module" src="/src/main.ts"></script>
+    </body>
+</html>

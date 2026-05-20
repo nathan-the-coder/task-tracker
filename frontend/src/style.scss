@@ -1,0 +1,46 @@
+@use "@picocss/pico/scss/pico" with (
+    $theme-color: "lime"
+);
+
+ul.unstyled {
+    list-style: none !important;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+ul.unstyled li {
+    padding: 0.5rem;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &:last-child {
+        border-bottom: none;
+    }
+}
+
+.list {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    margin-top: 1em;
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    span {
+        flex: 1;
+        padding: 0.5rem;
+        word-break: break-word;
+    }
+
+    div {
+        display: flex;
+        gap: 0.5rem;
+    }
+}
